@@ -1,0 +1,23 @@
+# Database files - DON'T PACK THESE!
+*.db
+*.sqlite
+*.sqlite3
+*.sql
+*.mdb
+
+# Secret stuff - DON'T PACK THESE!
+.env
+config.php
+*.key
+*.pem
+
+# System files - DON'T PACK THESE!
+.DS_Store
+Thumbs.db
+*.log
+
+# If you have Node.js - DON'T PACK THIS FOLDER!
+node_modules/
+
+# If you have Composer - DON'T PACK THIS!
+vendor/
